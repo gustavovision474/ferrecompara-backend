@@ -1,0 +1,23 @@
+meta {
+  name: put /api/Stores/me
+  type: http
+  seq: 1
+}
+
+put {
+  url: {{baseUrl}}/api/Stores/me
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "telefono": "",
+    "imagenPortadaUrl": "",
+    "direccion": ""
+  }
+}

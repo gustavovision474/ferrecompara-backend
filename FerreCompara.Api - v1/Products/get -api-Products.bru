@@ -1,0 +1,19 @@
+meta {
+  name: get /api/Products
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/api/Products
+  body: none
+  auth: bearer
+}
+
+params:query {
+  ~q: 
+}
+
+auth:bearer {
+  token: {{token}}
+}

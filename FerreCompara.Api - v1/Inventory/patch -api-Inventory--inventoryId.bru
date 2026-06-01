@@ -1,0 +1,27 @@
+meta {
+  name: patch /api/Inventory/:inventoryId
+  type: http
+  seq: 2
+}
+
+patch {
+  url: {{baseUrl}}/api/Inventory/:inventoryId
+  body: json
+  auth: bearer
+}
+
+params:path {
+  inventoryId: 
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "price": "",
+    "stock": "",
+    "offer": ""
+  }
+}

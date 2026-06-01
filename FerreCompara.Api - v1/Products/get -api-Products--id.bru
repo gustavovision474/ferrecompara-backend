@@ -1,0 +1,19 @@
+meta {
+  name: get /api/Products/:id
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/api/Products/:id
+  body: none
+  auth: bearer
+}
+
+params:path {
+  id: 
+}
+
+auth:bearer {
+  token: {{token}}
+}

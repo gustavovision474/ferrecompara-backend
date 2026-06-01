@@ -1,0 +1,15 @@
+meta {
+  name: get /api/Inventory/me
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/api/Inventory/me
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}

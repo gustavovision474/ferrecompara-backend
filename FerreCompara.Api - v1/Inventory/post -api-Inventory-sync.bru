@@ -1,0 +1,27 @@
+meta {
+  name: post /api/Inventory/sync
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/api/Inventory/sync
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  [
+    {
+      "productName": "",
+      "brand": "",
+      "price": "",
+      "stock": false,
+      "offer": false
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+meta {
+  name: patch /api/inventory/update-price
+  type: http
+  seq: 3
+}
+
+patch {
+  url: {{baseUrl}}/api/inventory/update-price
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "inventoryId": "",
+    "newPrice": ""
+  }
+}
